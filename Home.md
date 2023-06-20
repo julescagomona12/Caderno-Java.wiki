@@ -24,3 +24,7 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/operacoes.kt
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/condi%C3%A7%C3%B5es.kt
 
+# 6 classes em kotlin
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/classesk.kt
+
