@@ -12,3 +12,7 @@
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/variaveis.java
 
+# 4 Operações matematicas
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/operacoes.kt
+
