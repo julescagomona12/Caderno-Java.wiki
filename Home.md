@@ -20,3 +20,7 @@ https://github.com/julescagomona12/Caderno-Java
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/operacoes.kt
 
+# 5 Condições if else Kotlin
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/condi%C3%A7%C3%B5es.kt
+
