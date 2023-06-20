@@ -46,3 +46,5 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/funcoesk.kt
 
 # 11 Funções Kotlin (passando parâmetros e retornando)
 
+https://github.com/julescagomona12/Caderno-Java/blob/main/fkotlin.kt
+
