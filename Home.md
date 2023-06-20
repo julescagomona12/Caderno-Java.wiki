@@ -44,3 +44,5 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/variaveisboo.kt
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/funcoesk.kt
 
+# 11 Funções Kotlin (passando parâmetros e retornando)
+
