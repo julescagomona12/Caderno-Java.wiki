@@ -57,3 +57,5 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/classes2.kt
 https://github.com/julescagomona12/Caderno-Java/blob/main/imput.kt
 
 # 14 Equação de segundo grau
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/equacaose.kt
