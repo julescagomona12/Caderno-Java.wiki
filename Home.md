@@ -55,3 +55,5 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/classes2.kt
 # 13 Imput em Kotlin
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/imput.kt
+
+# 14 Equação de segundo grau
