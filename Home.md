@@ -38,3 +38,5 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/metodosj.java
 
 # 9 Variáveis Booleana Kotlin
 
+https://github.com/julescagomona12/Caderno-Java/blob/main/variaveisboo.kt
+
