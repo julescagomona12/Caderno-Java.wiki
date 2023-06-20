@@ -8,5 +8,7 @@
       }
 
 
-# Variáveis Java
+# 2 Variáveis Java
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/variaveis.java
 
