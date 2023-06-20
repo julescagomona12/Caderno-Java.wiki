@@ -32,3 +32,7 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/classesk.kt
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/classesj.java
 
+# metodos em java
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/metodosj.java
+
