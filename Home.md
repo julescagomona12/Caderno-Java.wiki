@@ -40,7 +40,7 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/metodosj.java
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/variaveisboo.kt
 
-# 10 
+# 10  Funções Kotlin
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/funcoesk.kt
 
