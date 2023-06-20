@@ -28,3 +28,7 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/condi%C3%A7%C3%B5es.kt
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/classesk.kt
 
+# 7 classes em java
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/classesj.java
+
