@@ -40,3 +40,7 @@ https://github.com/julescagomona12/Caderno-Java/blob/main/metodosj.java
 
 https://github.com/julescagomona12/Caderno-Java/blob/main/variaveisboo.kt
 
+# 10 
+
+https://github.com/julescagomona12/Caderno-Java/blob/main/funcoesk.kt
+
